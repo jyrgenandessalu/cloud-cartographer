@@ -1,0 +1,48 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    cluster: 'local'
+    environment: 'development'
+
+# Alertmanager configuration
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: []
+
+# Load rules once and periodically evaluate them
+rule_files: []
+
+# Scrape configurations
+scrape_configs:
+  # Prometheus itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Backend application metrics (if metrics endpoint is added)
+  # Note: Backend currently doesn't expose /metrics endpoint
+  # This can be enabled once Prometheus metrics middleware is added to the backend
+  # - job_name: 'backend'
+  #   static_configs:
+  #     - targets: ['backend:8080']
+  #   metrics_path: '/metrics'
+  #   scrape_interval: 10s
+
+  # Frontend metrics (if nginx exporter is added later)
+  # - job_name: 'frontend'
+  #   static_configs:
+  #     - targets: ['frontend:3000']
+
+  # PostgreSQL metrics via postgres_exporter
+  - job_name: 'postgres'
+    static_configs:
+      - targets: ['postgres-exporter:9187']
+    scrape_interval: 10s
+
+  # Node exporter (if added for host metrics)
+  - job_name: 'node'
+    static_configs:
+      - targets: ['node-exporter:9100']
+

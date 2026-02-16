@@ -1,0 +1,1098 @@
+{
+  "summary": {
+    "containers": {
+      "cloud-cartographer-frontend-1": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      },
+      "cloud-cartographer-backend-1": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      },
+      "cloud-cartographer-db-1": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      },
+      "prometheus": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      },
+      "grafana": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      },
+      "loki": {
+        "cpu": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "ram": {
+          "average": 0,
+          "peak": 0,
+          "min": 0
+        },
+        "network_rx": {
+          "average": 0,
+          "peak": 0
+        },
+        "network_tx": {
+          "average": 0,
+          "peak": 0
+        }
+      }
+    },
+    "database": {
+      "connections": {
+        "average": 3.0,
+        "peak": 3
+      },
+      "size_mb": {
+        "current": 7.42,
+        "growth": 0.0
+      }
+    }
+  },
+  "raw_measurements": [
+    {
+      "timestamp": "2026-01-09T23:32:14.973264",
+      "iteration": 1,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:32:45.214600",
+      "iteration": 2,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:33:15.487412",
+      "iteration": 3,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:33:45.730667",
+      "iteration": 4,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:34:15.932603",
+      "iteration": 5,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:34:46.183590",
+      "iteration": 6,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:35:16.416711",
+      "iteration": 7,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:35:46.726239",
+      "iteration": 8,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:36:16.938752",
+      "iteration": 9,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:36:47.125368",
+      "iteration": 10,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:37:17.352403",
+      "iteration": 11,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:37:47.562566",
+      "iteration": 12,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:38:17.749491",
+      "iteration": 13,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:38:48.007689",
+      "iteration": 14,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:39:18.197729",
+      "iteration": 15,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:39:48.396238",
+      "iteration": 16,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:40:18.577270",
+      "iteration": 17,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:40:48.758692",
+      "iteration": 18,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:41:18.930966",
+      "iteration": 19,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:41:49.175043",
+      "iteration": 20,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:42:19.409310",
+      "iteration": 21,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:42:49.667959",
+      "iteration": 22,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:43:19.899336",
+      "iteration": 23,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:43:50.114283",
+      "iteration": 24,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:44:20.333026",
+      "iteration": 25,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:44:50.575564",
+      "iteration": 26,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:45:20.760383",
+      "iteration": 27,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:45:50.970931",
+      "iteration": 28,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:46:21.183520",
+      "iteration": 29,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:46:51.419197",
+      "iteration": 30,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:47:21.648312",
+      "iteration": 31,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:47:51.888311",
+      "iteration": 32,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:48:22.125025",
+      "iteration": 33,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:48:52.378145",
+      "iteration": 34,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:49:22.615004",
+      "iteration": 35,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:49:52.874050",
+      "iteration": 36,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:50:23.044556",
+      "iteration": 37,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:50:53.317311",
+      "iteration": 38,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:51:23.604332",
+      "iteration": 39,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:51:53.798096",
+      "iteration": 40,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:52:24.039244",
+      "iteration": 41,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:52:54.274597",
+      "iteration": 42,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:53:24.478397",
+      "iteration": 43,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:53:54.711575",
+      "iteration": 44,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:54:24.895707",
+      "iteration": 45,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:54:55.118653",
+      "iteration": 46,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:55:25.358263",
+      "iteration": 47,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:55:55.578708",
+      "iteration": 48,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:56:25.794820",
+      "iteration": 49,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:56:56.010125",
+      "iteration": 50,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:57:26.266513",
+      "iteration": 51,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:57:56.490102",
+      "iteration": 52,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:58:26.697430",
+      "iteration": 53,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:58:56.995690",
+      "iteration": 54,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:59:27.234069",
+      "iteration": 55,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-09T23:59:57.475012",
+      "iteration": 56,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-10T00:00:27.720410",
+      "iteration": 57,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-10T00:00:57.916117",
+      "iteration": 58,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-10T00:01:28.169262",
+      "iteration": 59,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    },
+    {
+      "timestamp": "2026-01-10T00:01:58.406231",
+      "iteration": 60,
+      "containers": {
+        "cloud-cartographer-frontend-1": {},
+        "cloud-cartographer-backend-1": {},
+        "cloud-cartographer-db-1": {},
+        "prometheus": {},
+        "grafana": {},
+        "loki": {}
+      },
+      "database": {
+        "active_connections": 3,
+        "db_size_mb": 7.42
+      }
+    }
+  ]
+}
