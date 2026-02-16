@@ -2,7 +2,7 @@
 
 A comprehensive cloud migration cost analysis project for migrating a sample application (React frontend, Go backend, PostgreSQL database) to major cloud providers.
 
-## Project Status: ✅ Complete
+## Project Status:
 
 All mandatory deliverables have been completed:
 - ✅ Infrastructure Analysis Report
